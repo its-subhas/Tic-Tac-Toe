@@ -1,6 +1,7 @@
 import "./App.css";
 import Game from "./Components/Game";
 import GameContextProvider from "./Components/Store/GameContextProvider";
+import { Analytics } from "@vercel/analytics/react";
 
 function App() {
   return (
@@ -13,6 +14,7 @@ function App() {
           <Game />
         </div>
       </GameContextProvider>
+      <Analytics />
     </>
   );
 }
